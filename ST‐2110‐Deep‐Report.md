@@ -79,13 +79,6 @@ This report provides a comprehensive analysis of the SMPTE ST 2110 standard suit
 
 ## Introduction: Understanding SMPTE ST 2110
 
-<details>
-<summary>Click to expand</summary>
-
-# Draft Section: SMPTE ST 2110 Standard Overview
-
-</details>
-
 
 ## Introduction to SMPTE ST 2110
 
