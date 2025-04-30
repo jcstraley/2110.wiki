@@ -617,14 +617,14 @@ This section analyzes Christie Digital's current market position and product off
 
 Christie Digital is a global company specializing in audio-visual (AV) solutions, known primarily for its display technologies. Based on information from their corporate website and recent product announcements, their core product categories include:
 
-*   **Projectors:** Christie offers a wide range of projectors, including 1DLP and 3DLP models, with a strong focus on high-brightness, high-resolution (including 4K), and specialized applications like cinema (including DCI-compliant projectors), large venues, simulation, and 3D/virtual reality. They have heavily invested in RGB pure laser illumination technology, emphasizing color accuracy and high dynamic range (HDR) capabilities (e.g., Christie Eclipse projector).
-*   **Video Walls:** The company provides LED video wall solutions, catering to various applications from premium installations to more budget-conscious options. This includes MicroTiles LED and other direct-view LED products.
-*   **Image Processors & Content Management:** Christie offers image processing solutions like the Spyder series (e.g., Spyder X80, Spyder X20) for multi-windowing displays, large digital canvases, and managing complex display setups. They also provide content management and playback solutions, notably Pandoras Box, which integrates real-time rendering, compositing, and show control, often used in live events, projection mapping, and virtual production.
-*   **Integrated Solutions:** Christie positions itself as providing complete AV solutions, combining hardware with software tools (e.g., Mystique for automated camera-based alignment and calibration) and professional services (design, installation, maintenance).
+*   **Projectors:** Christie offers a wide range of projectors, including 1DLP and 3DLP models, with a strong focus on high-brightness, high-resolution (including 4K), and specialized applications like cinema (including DCI-compliant projectors), large venues, simulation, and 3D/virtual reality. You have heavily invested in RGB pure laser illumination technology, emphasizing color accuracy and high dynamic range (HDR) capabilities (e.g., Christie Eclipse projector), and recently introduced the Sapphire, a native 4K projector with hybrid RGB pure laser and laser phosphor illumination.
+*   **Video Walls:** The company offers LED video wall solutions, catering to a range of applications, from premium installations to more budget-conscious options. This includes MicroTiles LED and other direct-view LED products.
+*   **Image Processors & Content Management:** Christie offers image processing solutions such as the Spyder series (e.g., Spyder X80, Spyder X20) for multi-windowing displays, large digital canvases, and managing complex display setups. They also provide content management and playback solutions, notably Pandora's Box, which integrates real-time rendering, compositing, and show control, often used in live events, projection mapping, and virtual production.
+*   **Integrated Solutions:** Christie positions itself as providing comprehensive AV solutions, combining hardware with software tools (e.g., Mystique for automated camera-based alignment and calibration) and professional services (including design, installation, and maintenance).
 
 Key markets served include Cinema, Enterprise (corporate spaces, control rooms), Entertainment (theme parks, live events, projection mapping), and Education/Government.
 
-*Source: Based on information from https://www.christiedigital.com/ accessed on April 30, 2025.*
+*Source: Based on information from https://www.christiedigital.com/ accessed on April 30, 2025 as well as the "Christie Booth Tour at ISE 2025..." video at https://www.youtube.com/watch?v=hjkqkIHwOxA&t=2s *
 
 </details>
 
