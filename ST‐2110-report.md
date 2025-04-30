@@ -309,7 +309,7 @@ The high CAGR (16.9%) specifically for Live IP Broadcast Equipment strongly sugg
 <details>
 <summary>Click to expand</summary>
 
-As of late 2023, the adoption of the SMPTE ST 2110 standards suite was identified as a pivotal trend within the European media and broadcasting industry, driven by the need to modernize infrastructure and optimize operations. The standard's ability to offer increased flexibility in handling diverse formats (including 4K/8K UHD and HDR) and its compatibility with virtualized production tools and cloud-based workflows were key drivers.
+As of late 2023 (the latest authoritative information available), the adoption of the SMPTE ST 2110 standards suite was identified as a pivotal trend within the European media and broadcasting industry, driven by the need to modernize infrastructure and optimize operations. The standard's ability to offer increased flexibility in handling diverse formats (including 4K/8K UHD and HDR) and its compatibility with virtualized production tools and cloud-based workflows were key drivers.
 
 </details>
 
