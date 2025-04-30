@@ -1,7 +1,5 @@
 # Deep Research Report: SMPTE ST 2110 Market and Opportunity
 
-_Generated: Apr 30, 2025_
-
 ## Table of Contents
 
 - [1. Executive Summary](#1-executive-summary)
@@ -53,7 +51,6 @@ _Generated: Apr 30, 2025_
 
 # Deep Research Report: SMPTE ST 2110 Market and Opportunity
 
-*(Generated: Apr 30 2025)*
 
 ## 1. Executive Summary
 
@@ -77,7 +74,7 @@ This report provides a comprehensive analysis of the SMPTE ST 2110 standard suit
 </details>
 
 
-## Introduction: Understanding SMPTE ST 2110
+## 1. Understanding SMPTE ST 2110
 
 
 ## Introduction to SMPTE ST 2110
@@ -178,13 +175,6 @@ Products supporting ST 2110 are widely available from numerous manufacturers, an
 
 
 ## 2. Market Size and Opportunity
-
-<details>
-<summary>Click to expand</summary>
-
-# Draft Section: Market Size and Opportunity
-
-</details>
 
 
 ## Overall Broadcast Infrastructure Market Context
