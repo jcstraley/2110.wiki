@@ -54,9 +54,6 @@
 
 ## Executive Summary
 
-<details>
-<summary>Click to expand</summary>
-
 This report provides a comprehensive analysis of the SMPTE ST 2110 standard suite for professional media transport over managed IP networks, examining its market landscape, adoption trends, challenges, and strategic implications, with a specific focus on Christie Digital's positioning.
 
 **Market Overview & Opportunity:** The transition from traditional SDI to IP-based workflows is a defining trend in the broadcast and professional AV industries, driven by the need for greater flexibility, scalability, and support for advanced formats like UHD/HDR and remote production. SMPTE ST 2110 is the leading open standard facilitating this shift for uncompressed media transport. The overall broadcast infrastructure market is experiencing steady growth (CAGR ~7.7%[^1]), but segments directly related to IP transition, such as Live IP Broadcast Equipment, show much stronger growth (CAGR ~16.9%[^2]), projected to reach nearly USD 3.9 billion by 2031[^3]. Key opportunity segments include broadcast studios, OB trucks, sports/live events, high-end AV, and remote production hubs, fueled by investments in SDI-to-IP transitions and new builds.
@@ -72,9 +69,10 @@ This report provides a comprehensive analysis of the SMPTE ST 2110 standard suit
 **Strategic Recommendations for Christie Digital:** To capitalize on the ST 2110 opportunity, Christie should: 1) Deepen native ST 2110 integration into key products (displays, processors). 2) Focus on growth markets like live events, virtual production, and high-end AV where ST 2110 aligns with their strengths. 3) Enhance IP processing capabilities in Spyder/Pandoras Box. 4) Actively pursue interoperability testing and partnerships with IP infrastructure vendors. 5) Engage with standards bodies (SMPTE, AMWA). 6) Invest in IP workflow expertise and customer support. 7) Strategically use gateway products while prioritizing native integration.
 
 (author's note: If appropriate, please share your comments, suggestions, questions, corrections, or complaints)
+
+
 ---
 
-</details>
 
 
 ## 1. Understanding SMPTE ST 2110
