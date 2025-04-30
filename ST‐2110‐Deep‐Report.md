@@ -126,7 +126,7 @@ ST 2110 does not exist in isolation. It builds upon and interoperates with sever
 
 The transition to ST 2110 aims to leverage the flexibility, scalability, and cost-effectiveness of standard IP networking infrastructure for professional media applications. It enables more agile workflows, supports higher resolutions and dynamic ranges (like UHD/HDR), facilitates remote production, and moves away from the limitations of fixed-bandwidth, point-to-point SDI connections. The ultimate goal is to create a unified IP-based ecosystem for media production and distribution, catering to the demands of modern multi-platform content delivery.
 
-*Source: Based on information from https://www.smpte.org/standards/st2110 accessed on Apr 30 2025.*
+*Source: Based on information from https://www.smpte.org/standards/st2110 accessed on April 29, 2025.*
 
 </details>
 
@@ -167,7 +167,7 @@ The adoption of ST 2110 enables the media industry to leverage standard IT infra
 
 Products supporting ST 2110 are widely available from numerous manufacturers, and interoperability is a key focus, often demonstrated at industry events like the NAB Show and IBC via the IP Showcase.
 
-*Source: Based on information from https://www.smpte.org/smpte-st-2110-faq accessed on Apr 30 2025.*
+*Source: Based on information from https://www.smpte.org/smpte-st-2110-faq accessed on April 29, 2025.*
 
 ---
 
@@ -479,7 +479,7 @@ Further analysis reinforces the key challenges associated with ST 2110 adoption:
 *   **Higher Initial Costs:** Implementing an ST 2110 infrastructure typically involves substantial upfront investment in IP network hardware (switches, routers), software (orchestration, control), and specialized ST 2110-compatible equipment. While the cost of networking technology is decreasing, the initial financial barrier remains a significant consideration for many organizations.
 *   **Network Dependency:** The performance and reliability of an ST 2110 system are fundamentally dependent on the underlying IP network. Issues like network congestion, packet loss, or excessive latency can directly impact media quality, causing video degradation, audio synchronization problems, or operational disruptions. Ensuring adequate bandwidth, low latency, and robust QoS is critical but requires careful network design and management.
 
-*Source: Based on information from https://onediversified.com/insights/blog/smpte-st-2110 accessed on Apr 30 2025.*
+*Source: Based on information from https://onediversified.com/insights/blog/smpte-st-2110 accessed on April 30,2025.*
 
 </details>
 
@@ -515,7 +515,7 @@ One of the key motivations behind the development and adoption of standards like
 
 Therefore, while ST 2110 aims to prevent vendor lock-in, achieving seamless multi-vendor interoperability in practice remains a challenge that requires careful planning, testing, and ongoing vendor engagement.
 
-*Source: Based on information from https://www.keycodemedia.com/smpte-st-2110-takeaways-from-denver7s-ip-transformation-w/ and https://www.linkedin.com/pulse/smpte-st-2110-what-bring-willem-vermost accessed on Apr 30 2025.*
+*Source: Based on information from https://www.keycodemedia.com/smpte-st-2110-takeaways-from-denver7s-ip-transformation-w/ and https://www.linkedin.com/pulse/smpte-st-2110-what-bring-willem-vermost accessed on April 30, 2025.*
 
 ---
 
@@ -619,7 +619,7 @@ Christie Digital is a global company specializing in audio-visual (AV) solutions
 
 Key markets served include Cinema, Enterprise (corporate spaces, control rooms), Entertainment (theme parks, live events, projection mapping), and Education/Government.
 
-*Source: Based on information from https://www.christiedigital.com/ accessed on Apr 30 2025.*
+*Source: Based on information from https://www.christiedigital.com/ accessed on April 30, 2025.*
 
 </details>
 
@@ -639,7 +639,7 @@ However, recent product developments indicate an increasing engagement with IP-b
 
 These developments show Christie is actively adding ST 2110 compatibility to key processing and gateway products, acknowledging the standard's importance in their target markets, particularly live events and potentially broadcast-adjacent applications.
 
-*Source: Based on information from https://www.christiedigital.com/press-releases/multi-screen-windowing-and-gateway-technology-on-show-at-ldi/ and https://www.youtube.com/watch?v=o98XiqRpws8 accessed on Apr 30 2025.*
+*Source: Based on information from https://www.christiedigital.com/press-releases/multi-screen-windowing-and-gateway-technology-on-show-at-ldi/ and https://www.youtube.com/watch?v=o98XiqRpws8 accessed on April 30, 2025.*
 
 </details>
 
@@ -660,7 +660,7 @@ Christie Digital holds a strong position in the broader Professional AV (Pro AV)
 
 Their recent moves to incorporate ST 2110 support (Mastering Gateway, Spyder-S) suggest an effort to better align with IP workflows prevalent in their key markets (live events, high-end AV, potentially post-production) and perhaps increase relevance in broadcast applications where IP is becoming standard.
 
-*Source: Based on analysis of search results including https://www.christiedigital.com/, https://www.installation-international.com/business/christie-has-50-share-of-dlp-cinema-market, and product announcements accessed on Apr 30 2025.*
+*Source: Based on analysis of search results including https://www.christiedigital.com/, https://www.installation-international.com/business/christie-has-50-share-of-dlp-cinema-market, and product announcements accessed on April 30, 2025.*
 
 </details>
 
@@ -697,11 +697,13 @@ Based on the market analysis and Christie's current positioning, the following s
 
 1.  **Deepen ST 2110 Integration:** Continue and expand the integration of native ST 2110 interfaces (potentially using standardized hardware modules like IPMX-ready options where applicable) directly into key products, including high-end projectors, LED controllers, and image processors. This reduces reliance on external gateways, simplifies system design for customers, and signals stronger commitment to IP workflows.
 2.  **Target Key Growth Markets:** Focus ST 2110 product development and marketing efforts on segments where Christie has strength and IP adoption is accelerating, such as large-scale live events, virtual production, simulation, high-end corporate AV, and potentially broadcast studio display applications. Tailor features and messaging to the specific needs of these workflows.
-3.  **Enhance Processing for IP:** Ensure image processors like Spyder and content management systems like Pandoras Box have robust ST 2110 input/output capabilities and can seamlessly handle the demands of IP stream processing, including PTP synchronization and NMOS integration.
-4.  **Strengthen Interoperability & Partnerships:** Actively participate in industry interoperability testing events (e.g., JT-NM Tested). Forge strategic partnerships with leading broadcast IP infrastructure vendors (control systems, orchestration, core routing) to ensure seamless integration and validated interoperability of Christie products within larger ST 2110 ecosystems.
+3.  **Enhance Processing for IP-based streaming:** Ensure image processors like Spyder and content management systems like Pandoras Box have robust ST 2110 input/output capabilities and can seamlessly handle the demands of IP stream processing, including PTP synchronization and NMOS integration.
+4.  **Strengthen Interoperability & Partnerships:** Actively participate in industry interoperability testing events. Forge strategic partnerships with leading broadcast IP infrastructure vendors (control systems, orchestration, core routing) to ensure seamless integration and validated interoperability of Christie products within larger ST 2110 ecosystems.
 5.  **Engage with Standards Bodies:** Maintain active involvement in relevant standards organizations (SMPTE, AMWA, VSF, AIMS) to stay abreast of developments, contribute to standards evolution (especially NMOS), and ensure Christie's products align with industry direction.
 6.  **Develop IP Workflow Expertise & Support:** Invest in internal expertise and customer-facing support resources dedicated to IP networking and ST 2110 workflows. Offer training materials, best practice guides, and professional services to help customers navigate the complexities of designing, implementing, and managing ST 2110 systems incorporating Christie products.
 7.  **Leverage Gateway Solutions Strategically:** Continue offering gateway products like the Mastering Gateway as flexible solutions, particularly for integrating legacy equipment or providing high-density conversion, but prioritize native integration where feasible for new product generations.
+
+(author's note: If appropriate, I would truly appreciate any comments, corrections or even complaints about these recommendations)
 
 ---
 
