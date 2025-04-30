@@ -2,8 +2,8 @@
 
 ## Table of Contents
 
-- [1. Executive Summary](#1-executive-summary)
-- [Introduction: Understanding SMPTE ST 2110](#introduction-understanding-smpte-st-2110)
+- [Executive Summary](#1-executive-summary)
+- [1. Understanding SMPTE ST 2110](#introduction-understanding-smpte-st-2110)
 - [Introduction to SMPTE ST 2110](#introduction-to-smpte-st-2110)
 - [Core Principles](#core-principles)
 - [Relationship with Other Standards](#relationship-with-other-standards)
@@ -52,7 +52,7 @@
 # Deep Research Report: SMPTE ST 2110 Market and Opportunity
 
 
-## 1. Executive Summary
+## Executive Summary
 
 <details>
 <summary>Click to expand</summary>
