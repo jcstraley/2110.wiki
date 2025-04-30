@@ -1,5 +1,9 @@
 # Report: SMPTE ST 2110 Market and Opportunity (DRAFT)
 
+Prepared for Christie Digital
+Author: Jay Cee Straley
+April 30, 2025
+
 ## Table of Contents
 
 - [Executive Summary](#1-executive-summary)
@@ -220,7 +224,7 @@ Cloud-based broadcasting is another major trend, enabling scalability, global di
 *   **End Users:** Segments include OTT, cable, terrestrial, satellite, and IPTV. The OTT segment is expected to show noticeable growth.
 *   **Regional:** North America held a significant share (around 33%[^8]) in 2022. The Asia-Pacific region is identified as experiencing significant growth due to digitalization, increasing internet penetration, and demand for high-quality content.
 
-*Source: Based on information from https://www.acumenresearchandconsulting.com/press-releases/broadcast-infrastructure-market accessed on Apr 30 2025.*
+*Source: Based on information from https://www.acumenresearchandconsulting.com/press-releases/broadcast-infrastructure-market accessed on April 29, 2025.*
 
 </details>
 
