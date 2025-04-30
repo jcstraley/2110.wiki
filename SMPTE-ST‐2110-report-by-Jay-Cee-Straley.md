@@ -1,7 +1,9 @@
 # Report: SMPTE ST 2110 Market and Opportunity (DRAFT)
 
 Prepared for Christie Digital
+
 Author: Jay Cee Straley
+
 April 30, 2025
 
 ## Table of Contents
