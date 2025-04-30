@@ -298,13 +298,6 @@ The high CAGR (16.9%) specifically for Live IP Broadcast Equipment strongly sugg
 
 ## 3. Adoption Rate Analysis
 
-<details>
-<summary>Click to expand</summary>
-
-# Draft Section: Adoption Rate Analysis
-
-</details>
-
 
 ## Overview of Adoption Trends (Late 2023 Perspective)
 
@@ -434,13 +427,6 @@ Therefore, the successful adoption and deployment of ST 2110 are intrinsically l
 
 ## 4. Challenges and Barriers to Adoption
 
-<details>
-<summary>Click to expand</summary>
-
-# Draft Section: Challenges and Barriers to SMPTE ST 2110 Adoption
-
-</details>
-
 
 ## Overview of Transition Challenges
 
@@ -538,10 +524,8 @@ Therefore, while ST 2110 aims to prevent vendor lock-in, achieving seamless mult
 
 ## 5. SWOT Analysis for SMPTE ST 2110
 
-<details>
-<summary>Click to expand</summary>
 
-# Draft Section: SWOT Analysis for SMPTE ST 2110
+#  SWOT Analysis for SMPTE ST 2110
 
 Based on the research conducted into the SMPTE ST 2110 standard, market trends, adoption patterns, and challenges, the following SWOT analysis can be constructed:
 
@@ -613,10 +597,8 @@ Based on the research conducted into the SMPTE ST 2110 standard, market trends, 
 
 ## 6. Christie Digital Strategic Positioning
 
-<details>
-<summary>Click to expand</summary>
 
-# Draft Section: Christie Digital Strategic Positioning
+# Christie Digital Strategic Positioning
 
 This section analyzes Christie Digital's current market position and product offerings in the context of the growing adoption of SMPTE ST 2110 in professional AV and broadcast workflows.
 
@@ -750,7 +732,7 @@ Based on the market analysis and Christie's current positioning, the following s
 *   TVNewsCheck. (Undated). *Scale Dictates Broadcasters’ IP Transition*. Retrieved from https://tvnewscheck.com/tech/article/scale-dictates-broadcasters-ip-transition/
 *   Vermøst, Willem. (Undated). *SMPTE ST 2110: What does it bring?* LinkedIn Pulse. Retrieved from https://www.linkedin.com/pulse/smpte-st-2110-what-bring-willem-vermost
 
-*(Note: All URLs accessed on Apr 30 2025. Market data figures and CAGRs are as reported by the sources cited.)*
+*(Note: All URLs accessed on April 29 and April 30, 2025. Market data figures and CAGRs are as reported by the sources cited.)*
 
 
 
