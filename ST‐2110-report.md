@@ -261,7 +261,7 @@ Key drivers for this market include:
 
 This high growth rate in media processing solutions, particularly in cloud and real-time applications, underscores the industry's shift towards software-defined, IP-centric operations where standards like ST 2110 play a crucial role in the underlying transport infrastructure.
 
-*Source: Based on information from https://www.sphericalinsights.com/reports/media-video-processing-solutions-market accessed on Apr 30 2025.*
+*Source: Based on information from https://www.sphericalinsights.com/reports/media-video-processing-solutions-market accessed on April 30, 2025.*
 
 </details>
 
@@ -294,7 +294,7 @@ Key drivers for this specific market segment include:
 
 The high CAGR (16.9%) specifically for Live IP Broadcast Equipment strongly suggests rapid investment in technologies supporting IP workflows, aligning with the adoption trends of standards like SMPTE ST 2110.
 
-*Source: Based on information from https://www.consegicbusinessintelligence.com/live-ip-broadcast-equipment-market accessed on Apr 30 2025.*
+*Source: Based on information from https://www.consegicbusinessintelligence.com/live-ip-broadcast-equipment-market accessed on April 30, 2025.*
 
 ---
 
@@ -348,7 +348,7 @@ As of late 2023 (the latest authoritative information available), the adoption o
 
 The expectation was that ST 2110 adoption would continue, leading to further standardization, development of best practices, and refinement of IP-based workflows. The integration with cloud and hybrid-cloud strategies was also seen as a continuing trend, enabling more tailored and streamlined operations. Decreasing costs were anticipated to make ST 2110 accessible to a wider range of broadcasters.
 
-*Source: Based on information from https://www.tvbeurope.com/ip-migration/the-trends-of-2023-smpte-st-2110-adoption-and-hybrid-cloud-deployments accessed on Apr 30 2025.*
+*Source: Based on information from https://www.tvbeurope.com/ip-migration/the-trends-of-2023-smpte-st-2110-adoption-and-hybrid-cloud-deployments accessed on April 30, 2025.*
 
 </details>
 
@@ -378,7 +378,7 @@ Many station groups are adopting a hybrid approach or developing phased migratio
 
 Vendors are also working to ease the transition by improving interoperability through NMOS standards (IS-04, IS-05) and developing orchestration software and tools that present the IP system in a way that is more familiar to traditional broadcast engineers, mimicking the look and feel of traditional routers.
 
-*Source: Based on information from https://tvnewscheck.com/tech/article/scale-dictates-broadcasters-ip-transition/ accessed on Apr 30 2025.*
+*Source: Based on information from https://tvnewscheck.com/tech/article/scale-dictates-broadcasters-ip-transition/ accessed on April 30, 2025.*
 
 </details>
 
@@ -399,7 +399,7 @@ Outside Broadcast (OB) trucks and new facility builds (greenfield projects) have
 
 These examples demonstrate that in scenarios where significant infrastructure investment is already planned (new trucks, new buildings), the benefits of IP and ST 2110 (scalability, future-proofing, potential for new workflows) often outweigh the challenges, making it the preferred path forward.
 
-*Source: Based on information from https://www.nepgroup.com/resources/nep-uk-unveils-purposely-built-smpte-st-2110-compliant-ip-based-broadcast-vehicles and https://tvnewscheck.com/tech/article/scale-dictates-broadcasters-ip-transition/ accessed on Apr 30 2025.*
+*Source: Based on information from https://www.nepgroup.com/resources/nep-uk-unveils-purposely-built-smpte-st-2110-compliant-ip-based-broadcast-vehicles and https://tvnewscheck.com/tech/article/scale-dictates-broadcasters-ip-transition/ accessed on April 30, 2025.*
 
 </details>
 
@@ -423,7 +423,7 @@ NMOS acts as the essential control plane or
 
 Therefore, the successful adoption and deployment of ST 2110 are intrinsically linked to the maturity and implementation of both AES67 for audio interoperability and the NMOS suite for system discovery, registration, and connection management.
 
-*Source: Based on information from https://netinsight.net/what-is-smpte-2110-and-nmos-all-about-2/ and https://www.smpte.org/standards/st2110 accessed on Apr 30 2025.*
+*Source: Based on information from https://netinsight.net/what-is-smpte-2110-and-nmos-all-about-2/ and https://www.smpte.org/standards/st2110 accessed on April 30, 2025.*
 
 ---
 
@@ -468,7 +468,7 @@ Broadcasters and media organizations are adopting ST 2110 at varying paces, infl
 *   **Workflow Changes:** The transition necessitates adapting existing workflows. For instance, managing audio streams (potentially many more than in SDI) and associating them with video requires new operational procedures and potentially different user interfaces on control systems.
 *   **Cyber Security:** Moving to standard IP infrastructure introduces new cyber security vulnerabilities that must be rigorously addressed to match the inherent security of isolated SDI systems.
 
-*Source: Based on information from https://www.qvest.com/en/insights/challenges-of-the-transformation-to-smpte-st-2110 accessed on Apr 30 2025.*
+*Source: Based on information from https://www.qvest.com/en/insights/challenges-of-the-transformation-to-smpte-st-2110 accessed on April 30, 2025.*
 
 </details>
 
@@ -501,7 +501,7 @@ Beyond the technical and cost hurdles, organizational factors play a significant
 *   **Cross-functional Collaboration:** IP workflows often require closer collaboration between traditional broadcast departments and IT departments. Differences in operational practices, priorities, and technical language can create friction or obstacles if not managed effectively. Overcoming these cross-functional challenges is crucial for successful implementation and operation.
 *   **Workflow Adjustments:** Staff need to adapt to new operational procedures for managing IP streams, potentially using different control interfaces and troubleshooting methods compared to SDI.
 
-*Source: Based on information from https://www.smpte.org/virtual-course/st2110, https://tvnewscheck.com/tech/article/scale-dictates-broadcasters-ip-transition/, and https://www.qvest.com/en/insights/challenges-of-the-transformation-to-smpte-st-2110 accessed on Apr 30 2025.*
+*Source: Based on information from https://www.smpte.org/virtual-course/st2110, https://tvnewscheck.com/tech/article/scale-dictates-broadcasters-ip-transition/, and https://www.qvest.com/en/insights/challenges-of-the-transformation-to-smpte-st-2110 accessed on April 30, 2025.*
 
 </details>
 
