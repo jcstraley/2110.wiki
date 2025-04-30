@@ -63,7 +63,7 @@ Thank you again for the opportunity to speak with your team. Following our conve
 
 This report provides a comprehensive analysis of the SMPTE ST 2110 standard suite for professional media transport over managed IP networks, examining its market landscape, adoption trends, challenges, and strategic implications, with a specific focus on Christie Digital's positioning.
 
-**Market Overview & Opportunity:** The transition from traditional SDI to IP-based workflows is a defining trend in the broadcast and professional AV industries, driven by the need for greater flexibility, scalability, and support for advanced formats like UHD/HDR and remote production. SMPTE ST 2110 is the leading open standard facilitating this shift for uncompressed media transport. The overall broadcast infrastructure market is experiencing steady growth (CAGR ~7.7%[^1]). Still, segments directly related to IP transition, such as Live IP Broadcast Equipment, show much stronger growth (CAGR ~16.9%[^2]), projected to reach nearly USD 3.9 billion by 2031[^3]. Key opportunity segments include broadcast studios, OB trucks, sports and live events, high-end AV, and remote production hubs, driven by investments in SDI-to-IP transitions and new builds.
+**Market Overview & Opportunity:** The transition from traditional SDI to IP-based workflows is a defining trend in the broadcast and professional AV industries, driven by the need for greater flexibility, scalability, and support for advanced formats like UHD/HDR and remote production. SMPTE ST 2110 is the leading open standard facilitating this shift for uncompressed media transport. The overall broadcast infrastructure market is experiencing steady growth (CAGR ~7.7%[^1]). Still, segments directly related to IP transition, such as Live IP Broadcast Equipment, show much stronger growth (CAGR ~16.9%[^2]), projected to reach nearly $3.9 billion by 2031[^3]. Key opportunity segments include broadcast studios, OB trucks, sports and live events, high-end AV, and remote production hubs, driven by investments in SDI-to-IP transitions and new builds.
 
 **Adoption Rate:** ST 2110 adoption is most advanced among Tier 1 broadcasters, major OB providers, and greenfield projects where the scale, complexity, and need for future-proofing justify the investment. Adoption is slower in mid-market and smaller local stations due to significant cost barriers, technical complexity, and skills gaps. Hybrid SDI/IP approaches are common. The successful deployment of ST 2110 relies heavily on the maturity and implementation of complementary standards, such as AMWA NMOS for discovery and control, and AES67 for audio interoperability.
 
@@ -192,7 +192,7 @@ Products supporting ST 2110 are widely available from numerous manufacturers, an
 
 The market for SMPTE ST 2110 solutions exists within the broader context of the global broadcast infrastructure market. This market encompasses the hardware, software, and services required for the transmission, reception, and distribution of television and radio signals.
 
-According to Acumen Research and Consulting (July 2024), the global broadcast infrastructure market was valued at USD 15.7 billion in 2022[^5]. It is projected to grow to USD 32.5 billion by 2032[^6], expanding at a Compound Annual Growth Rate (CAGR) of 7.7%[^7] during the forecast period (2023-2032).
+According to Acumen Research and Consulting (July 2024), the global broadcast infrastructure market was valued at $15.7 billion in 2022[^5]. It is projected to grow to $32.5 billion by 2032[^6], expanding at a Compound Annual Growth Rate (CAGR) of 7.7%[^7] during the forecast period (2023-2032).
 
 Key drivers for this overall market growth include:
 
@@ -239,7 +239,7 @@ Cloud-based broadcasting is another major trend, enabling scalability, global di
 
 Another closely related market is the Media Video Processing Solutions market, which encompasses technologies for video transcoding, editing, compression, streaming, and analytics – functions essential in modern IP-based workflows, including those utilizing ST 2110.
 
-According to Spherical Insights (July 2024), the Global Media Video Processing Solutions Market was valued at USD 16.61 billion in 2023[^9]. It is projected to reach USD 73.51 billion by 2033[^10], growing at a significantly higher CAGR of 16.04%[^11] during the forecast period from 2023 to 2033.
+According to Spherical Insights (July 2024), the Global Media Video Processing Solutions Market was valued at $16.61 billion in 2023[^9]. It is projected to reach $73.51 billion by 2033[^10], growing at a significantly higher CAGR of 16.04%[^11] during the forecast period from 2023 to 2033.
 
 Key drivers for this market include:
 
@@ -276,7 +276,7 @@ This high growth rate in media processing solutions, particularly in cloud and r
 
 Focusing more specifically on the equipment enabling the SDI-to-IP transition, the Live IP Broadcast Equipment market provides a relevant indicator. This market encompasses devices designed for distributing audio and video over IP networks, including encoders, video servers, antennas, and production switchers – many of which are increasingly based on standards such as ST 2110.
 
-According to Consegic Business Intelligence (August 2024), the Live IP Broadcast Equipment Market was estimated at USD 974.02 million in 2022[^12]. It is projected to grow significantly, reaching over USD 3,879.17 million by 2031[^13], expanding at a high compound annual growth rate (CAGR) of 16.9%[^14] from 2023 to 2031.
+According to Consegic Business Intelligence (August 2024), the Live IP Broadcast Equipment Market was estimated at $974.02 million in 2022[^12]. It is projected to grow significantly, reaching over $3.88 billion by 2031[^13], expanding at a high compound annual growth rate (CAGR) of 16.9%[^14] from 2023 to 2031.
 
 Key drivers for this specific market segment include:
 
